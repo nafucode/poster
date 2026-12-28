@@ -1,57 +1,51 @@
-# React + TypeScript + Vite
+# Elevator Project Poster
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Build a project case poster from photos and lift specifications, save the editable project and export a PNG.
 
-Currently, two official plugins are available:
+电梯项目案例海报与技术文档提取
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[**Open live demo**](https://manual-seven-omega.vercel.app/) · [Sample input](docs/project.json) · [Sample output](docs/updated.json) · [MIT](LICENSE)
 
-## Expanding the ESLint configuration
+![Animated walkthrough of the Elevator Project Poster example](docs/workflow.gif)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## When to use it
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+Prepare case studies for distributor presentations or social posts. The `/extractor` route also handles manuals. For that workflow alone, use [manual-installation](https://github.com/nafucode/manual-installation). The hosted build also shows a Factory Visit link that is absent from this branch.
+
+## Try the example
+
+1. Download [project.json](docs/project.json) using GitHub’s **Download raw file** button. The sample uses fictional data.
+2. Load the project JSON, change the description to “Two passenger lifts serve five floors.” and save the project. Compare it with the updated JSON. Add your own authorized photos before exporting a PNG.
+3. Compare with [updated.json](docs/updated.json).
+
+## Run locally
+
+Use Node.js 22 with Git. These commands assume macOS or Linux.
+
+```bash
+git clone https://github.com/nafucode/poster.git
+cd poster
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open [localhost](http://localhost:5173/), or use the address printed by the development server.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Use `/extractor` to review numbered DOCX chapters. Use the home page for the poster editor.
 
-export default tseslint.config({
-  extends: [
-    // other configs...
-    // Enable lint rules for React
-    reactX.configs['recommended-typescript'],
-    // Enable lint rules for React DOM
-    reactDom.configs.recommended,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+## Data and privacy
+
+The editor stores drafts in local storage. Saved JSON can embed images. Review the file before sharing. The share action may open another app. Automatic translation in the extractor sends text to MyMemory.
+
+## Proposed roadmap
+
+- [ ] Check overflow for long project names
+- [ ] Offer a smaller export for messaging apps.
+
+## Contributing
+
+[Open an issue](https://github.com/nafucode/poster/issues) with steps to reproduce, expected behavior and actual results. Use synthetic data only. Check the editor and the exported PNG at full size. Use an invented project and photos you can redistribute. Submit a focused pull request with your test results.
+
+## License
+
+[MIT](LICENSE) © 2026 nafucode. Retain the copyright and license notice in copies or substantial portions. Third-party dependencies and assets retain their own terms. This license grants no trademark rights.

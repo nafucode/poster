@@ -1,0 +1,23 @@
+{
+  "projectName": "Demo Hall",
+  "projectNameEn": "PROJECT CASE",
+  "country": "Example City",
+  "countryFlag": "",
+  "usage": "Office",
+  "year": "2026",
+  "units": "2",
+  "load": "630",
+  "speed": "1.0",
+  "floors": "5",
+  "driveType": "Gearless",
+  "controlType": "Duplex",
+  "description": "Fictional training project",
+  "features": [
+    "Two cars"
+  ],
+  "mainImage": "",
+  "subImages": [],
+  "brand": "DEMO",
+  "brandTagline": "Sample only",
+  "theme": "editorial"
+}
